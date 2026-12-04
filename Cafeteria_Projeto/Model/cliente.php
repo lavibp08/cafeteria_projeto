@@ -1,7 +1,7 @@
 <?php
     namespace Cafeteria\Projeto\model;
  
-    class Veterinario{
+    class Cliente{
         //Atributo é private = Encapsulamento
         private int $codigo;
         private string $nome;
@@ -37,7 +37,6 @@
                    "<br>Telefone: ".$this->telefone.
                    "<br>Salário: ".$this->cpf.
                    "<br>Endereço: ".$this->email.
-                   "<br>Endereço: ".$this->senha;
         }//fim do método imprimir
     }//fim da classe
 ?>

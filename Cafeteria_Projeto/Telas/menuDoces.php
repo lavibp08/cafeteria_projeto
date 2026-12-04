@@ -11,3 +11,8 @@
     $atualizar = new doces();//Adicionar na DAO
     $mensagem = "";
 ?>
+<a href="carrinho.php?acao=add&id=<?php echo $produto['id']; ?>">
+    Adicionar ao Carrinho
+</a>
+
+

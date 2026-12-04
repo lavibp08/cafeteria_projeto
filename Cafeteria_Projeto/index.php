@@ -16,6 +16,6 @@
     <button><a href="telas/brindes.php">Brindes</a></button><br><br>
     <button><a href="telas/contato.php">Contado</a></button><br><br>
     <button><a href="telas/freebies.php">Brindes e mais!</a></button><br><br>
-    <button><a href="telas/carrinho.php">Carrinho</a></button><br><br>
+    <button><a href="telas/carrinho.php">Comprar</a></button><br><br>
 </body>
 </html>
