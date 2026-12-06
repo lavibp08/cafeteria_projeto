@@ -10,7 +10,14 @@
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="/cafeteria_projeto/Cafeteria_Projeto/Css/estilo.css">
     <link rel="stylesheet" href="/cafeteria_projeto/Cafeteria_Projeto/Css/estilo.css?v=2">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dingga Coffee</title>
+    <link rel="icon" type="image/png" href="/cafeteria_projeto/Cafeteria_Projeto/Css/cafe.png">
+    
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <script src="https://jsdelivr.net"></script>
+    <link rel="stylesheet" href="/cafeteria_projeto/Cafeteria_Projeto/Css/estilo.css">
 </head>
 <body>
 <nav class="navbar navbar-expand bg-1">
