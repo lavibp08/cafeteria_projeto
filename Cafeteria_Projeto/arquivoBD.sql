@@ -7,6 +7,8 @@ create table cliente(
     email varchar(200) not null,
     telefone varchar(200) not null,
     CPF bigint not null
+    senha varchar(200) not null,
+    pontos int not null
 )engine = InnoDB;
 select * from cliente;
  

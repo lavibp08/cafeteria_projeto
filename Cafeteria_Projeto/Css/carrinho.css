@@ -1,0 +1,100 @@
+.banner-carrinho {
+    background-color: #F765A3;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.caixa-carrinho {
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    padding: 35px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+.lista-itens {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.lista-itens th {
+    color: #5C8D89;
+    text-align: left;
+    padding: 12px;
+    border-bottom: 2px solid #E3F9F1;
+    font-weight: 700;
+}
+
+.lista-itens td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #F2F2F2;
+    color: #3A3A3A;
+}
+
+.qtd-pilula {
+    background-color: #D6F8A8;
+    color: #2E4A16;
+    padding: 4px 14px;
+    border-radius: 15px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.link-remover {
+    background-color: #FFE5EC;
+    color: #D90429;
+    padding: 6px 14px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.link-remover:hover {
+    background-color: #FFB3C6;
+    color: #9B001C;
+}
+
+.linha-total {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 2px dashed #F765A3;
+}
+
+.botoes-rodape-carrinho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn-verde-acao {
+    background-color: #B5E86C;
+    color: #2E4A16;
+    padding: 10px 26px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.btn-verde-acao:hover {
+    background-color: #a3dc53;
+    color: #2E4A16;
+}
+
+.btn-menta-voltar {
+    background-color: #E3F9F1;
+    color: #2E4A16;
+    padding: 8px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+}

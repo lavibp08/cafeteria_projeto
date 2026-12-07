@@ -1,0 +1,16 @@
+.secao-home {
+    width: 90%;
+    max-width: 1140px;
+    margin: 50px auto;
+    padding: 0;
+}
+
+.secao-home .card-produto {
+    padding: 20px;
+}
+
+.secao-home .btn-lima {
+    padding: 8px 24px;
+    margin-top: 10px;
+    display: inline-block;
+}

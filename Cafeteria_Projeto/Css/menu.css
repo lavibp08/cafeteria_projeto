@@ -1,0 +1,44 @@
+.form-compra {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.input-qtd {
+    width: 65px;
+    text-align: center;
+    border: 2px solid var(--verde-lima);
+    border-radius: 15px;
+    padding: 3px;
+    font-weight: 600;
+    color: var(--texto-escuro);
+}
+
+.btn-comprar {
+    background-color: var(--rosa-vibrante);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    width: 100%;
+    transition: transform 0.15s, background-color 0.2s;
+}
+
+.btn-comprar:hover {
+    background-color: #e0488a;
+    transform: scale(1.03);
+}
+
+.img-produto {
+    width: 100%;
+    height: 150px;
+    object-fit: cover; /* Corta o excesso sem esticar a imagem */
+    border-radius: 15px;
+    margin-bottom: 12px;
+    display: block;
+}
