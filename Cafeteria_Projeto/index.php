@@ -128,12 +128,12 @@
 
         <!-- Slide 2 -->
         <div class="carousel-item">
-            <img src="Imagens/banner2.png" alt="Banner 2" class="img-banner">
+            <img src="Imagens/banner3.jpeg" alt="Banner 2" class="img-banner">
         </div>
 
         <!-- Slide 3 -->
         <div class="carousel-item">
-            <img src="Imagens/banner3.png" alt="Banner 3" class="img-banner">
+            <img src="Imagens/banner2.jpeg" alt="Banner 3" class="img-banner">
         </div>
     </div>
 </div>
